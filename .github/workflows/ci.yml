@@ -47,7 +47,7 @@ jobs:
       - name: Hugging Face export (aggregates only, no Jev rows)
         run: python -m pytest -q hf/test_build.py hf/c3/test_c3_build.py
       - name: raw prompt templates of the local arms
-        run: node --test bench/lib/
+        run: node --test bench/lib/*.test.mjs
       - name: tool map is reproducible from the committed rows
         run: |
           node bench/toolmap.mjs > /dev/null

@@ -1,4 +1,4 @@
-// node --test bench/lib/: raw prompt templates of the local arms (plan/t12.md, template rule)
+// node --test bench/lib/*.test.mjs: raw prompt templates of the local arms (plan/t12.md, template rule)
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { rawPrompt, TEMPLATES } from './templates.mjs';
