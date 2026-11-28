@@ -44,7 +44,7 @@ const num = x => { const m = String(x ?? '').match(/-?[\d.]+/); return m ? Numbe
 const wallS = rows => { const ts = rows.map(r => Date.parse(r.ts)).filter(Number.isFinite).sort((a, b) => a - b); return ts.length > 1 ? Math.round((ts.at(-1) - ts[0]) / 1000) : null; };
 const goldRoute = new Map();
 for (const lang of ['de', 'en']) for (const g of readJsonl(path.join(ROOT, 'reference', 'route1', `gold.${lang}.jsonl`))) goldRoute.set(`${g.line}|${g.question}`, g.choice);
-const FAMILY = { 'qwen3-4b': 'Qwen3', 'qwen3-14b': 'Qwen3', 'qwen3-32b': 'Qwen3', 'qwen3-30b-a3b': 'Qwen3 (MoE)', 'qwen3.8-27b': 'Qwen3.8', 'gemma4-e4b': 'Gemma 4', 'gemma4-12b': 'Gemma 4', 'winnow-12b': 'Gemma 4 (LoRA)', 'shisa-de-1': 'Gemma 4 (MoE, German-tuned)', 'granite4-micro': 'Granite 4', 'phi4-14b': 'Phi-4', 'mistral-small3.2-24b': 'Mistral Small 3.2' };
+const FAMILY = { 'qwen3-4b': 'Qwen3', 'qwen3-14b': 'Qwen3', 'qwen3-32b': 'Qwen3', 'qwen3-30b-a3b': 'Qwen3 (MoE)', 'qwen3.8-27b': 'Qwen3.8', 'gemma4-e4b': 'Gemma 4', 'gemma4-12b': 'Gemma 4', 'winnow-12b': 'Gemma 4 (LoRA)', 'shisa-de-1': 'Gemma 4 (MoE, German-tuned)', 'granite4-micro': 'Granite 4', 'phi4-14b': 'Phi-4', 'mistral-small3.2-24b': 'Mistral Small 3.2', 'inkling-2-mini': 'Inkling 2 (looped MoE)' };
 const PARAMS = { 'winnow-12b': 11.9 };
 const QUANT = { 'winnow-12b': 'Q8_0' };
 const rowsOut = []; const probeOut = [];

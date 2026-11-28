@@ -11,8 +11,10 @@
  *   phi4     Phi-4 (no thinking mode)
  *   mistral  Mistral Small 3.2 (no thinking mode)
  *   granite  Granite 4 (no thinking mode)
+ *   inkling2 Inkling 2 Mini: Ollama names the built-in renderer inkling2 (no template text); effort 0
+ *            plus an empty thinking part, because effort 0 alone does not switch reasoning off fully
  */
-export const TEMPLATES = ['chatml', 'gemma4', 'gemma', 'phi4', 'mistral', 'granite'];
+export const TEMPLATES = ['chatml', 'gemma4', 'gemma', 'phi4', 'mistral', 'granite', 'inkling2'];
 
 export function rawPrompt(template, system, user, prefix = '') {
   switch (template) {
@@ -22,6 +24,10 @@ export function rawPrompt(template, system, user, prefix = '') {
     case 'mistral': return `[SYSTEM_PROMPT]${system}[/SYSTEM_PROMPT][INST]${user}[/INST]${prefix}`;
     case 'granite': return `<|start_of_role|>system<|end_of_role|>${system}<|end_of_text|>\n<|start_of_role|>user<|end_of_role|>${user}<|end_of_text|>\n<|start_of_role|>assistant<|end_of_role|>${prefix}`;
     case 'chatml': return `<|im_start|>system\n${system}<|im_end|>\n<|im_start|>user\n${user}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n${prefix}`;
+    case 'inkling2': return `<|message_system|><|content_text|>${system}<|end_message|>`
+      + '<|message_system|><|content_text|>Thinking effort level: 0<|end_message|>'
+      + `<|message_user|><|content_text|>${user}<|end_message|>`
+      + `<|message_model|><|content_thinking|><|end_message|><|message_model|><|content_text|>${prefix}`;
     default: throw new Error(`unknown template ${template}`);
   }
 }
