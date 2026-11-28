@@ -53,6 +53,10 @@
         "reason": "repo root: description, licences, the usage notice of the Jev outputs, dependencies"
       },
       {
+        "path": "^bench/lib/[a-z0-9_-]+\\.test\\.mjs$",
+        "reason": "node:test files of the bench library (raw prompt templates), run in CI"
+      },
+      {
         "path": "^LICENSES/[A-Za-z0-9.-]+\\.txt$",
         "reason": "licence texts"
       },

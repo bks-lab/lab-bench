@@ -52,6 +52,8 @@ export const SERIES = [
   { arm: 'mistral-small3.2-24b', model: 'mistral-small3.2:24b', template: 'mistral', cls: 'large' },
   { arm: 'qwen3.8-27b', model: 'qwen3.8:27b', template: 'chatml', cls: 'large' },
   { arm: 'shisa-de-1', model: 'hf.co/mradermacher/shisa-de-1-GGUF:Q4_K_M', template: 'gemma4', cls: 'german-moe' },
+  // added 2026-11-28 (plan/t12.md, addendum): Thinking Machines, Apache 2.0, 26.1B looped MoE, Ollama IQ4_NL 19 GB
+  { arm: 'inkling-2-mini', model: 'inkling-2-mini:26b-a5b', template: 'inkling2', cls: 'moe' },
 ];
 // The arm measured before T12 (results/route1/method.md), listed for the series table only.
 export const MEASURED = [{ arm: 'winnow-12b', model: 'hf.co/EldanRing/Winnow-12B:Q8_0', template: 'gemma4', cls: 'medium' }];
