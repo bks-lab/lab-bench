@@ -197,3 +197,23 @@ reports and the map.
 
 Total PC time of the series: 5 h 50 min (13:15 to 19:05 UTC including
 probes and template checks), plus 4 min for the load pass.
+
+## Addendum 2026-11-28: Inkling 2 Mini
+
+One arm added after the series (plan/t12.md, Addendum 2026-11-28); the tables above are unchanged. Same card, but
+through the GPU VM `hssgpu01` (vfio) with Ollama v0.40.19 in Docker and vLLM stopped, called from the Mac through an
+ssh tunnel instead of the LAN, so p50 and per-hour values carry that path. Thinking off by an empty thinking part.
+
+| class | model | quant | scen de | scen en | int2 de | int2 en | fd26 en | slot F1 de | slot F1 en | frame de | frame en | p50 ms route1 | decisions per h | p50 ms ex1 | utterances per h | VRAM GiB | load s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| moe | inkling-2-mini | IQ4_NL | 69.2 | 71.9 | 88.4 | 91.1 | **62.9** | 44.9 | 46.8 | 32.2 | 31.1 | 112 | 30,006 | 378 | 9,017 | 21.3 | 14.6 |
+
+- **Routing:** 3.2 points below Qwen3.8-27B on MASSIVE scenario de (69.2 against 72.4), level with Gemma 4 E4B
+  (69.7), and the best fast-decisions value of the series (62.9 against 62.0). Letter mass 1.000, no format failure,
+  no prefix needed.
+- **Extraction:** slot F1 de 44.9, second to Qwen3.8-27B (54.3) and ahead of every other arm; exact frame 32.2.
+- **Speed:** 30,006 decisions per hour, 1.8 times Qwen3.8-27B (16,739), the effect of 3.4B active parameters.
+- **Memory:** 21.3 GiB peak by nvidia-smi; `/api/ps` reports 2.6 GiB, far below, as with the Gemma 4 builds, so fit
+  is read from nvidia-smi only. It fits the card. Load 14.6 s (three loads 14.6, 15.1, 13.9 s), the slowest of the
+  series.
+- The run is one run, like every arm above.

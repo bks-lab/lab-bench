@@ -29,4 +29,6 @@ Per model before its full route1 run (`plan/t12.md`): 20 route1 questions (`--pe
 | qwen3.8-27b | template check | | | | chat 137 tokens, raw 139 (diff 2) | |
 | shisa-de-1 | `""` | 20 | 0.99785 | 0 | `"A"` `"C"` `"B"` `"G"` | `results/route1/shisa-de-1/2026-10-09-run1-probe.jsonl` |
 | shisa-de-1 | template check | | | | chat 137 tokens, raw 139 (diff 2) | |
+| inkling-2-mini | `""` | 20 | 0.9998 | 0 | `"A"` `"C"` `"G"` `"D"` | `results/route1/inkling-2-mini/2026-11-28-run1-probe.jsonl` |
+| inkling-2-mini | template check | | | | chat 143 tokens, raw 146 (diff 3) | |
 
