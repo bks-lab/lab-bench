@@ -467,6 +467,48 @@
    "measured_by_t12_driver": true
   },
   {
+   "arm": "inkling-2-mini",
+   "model": "inkling-2-mini:26b-a5b",
+   "family": "Inkling 2 (looped MoE)",
+   "size_class": "moe",
+   "params_b": 26.1,
+   "quant": "IQ4_NL",
+   "digest": "7a228e6f7e559f9de447e4b5b7d0127b64b5747e18034d64e46e5908027cb8ba",
+   "route1": {
+    "accuracy": 77.7,
+    "n": 14396,
+    "excluded_unanswered_by_design": 100,
+    "accuracy_groups": {
+     "massive scenario, de": 69.2,
+     "massive scenario, en": 71.9,
+     "massive intent, 2+ options, de": 88.4,
+     "massive intent, 2+ options, en": 91.1,
+     "fastdec, tasks with 26 options or fewer, en": 62.9
+    },
+    "letter_mass_below_05_share": 0.001,
+    "letter_mass_median": 0.9999,
+    "format_failure": false,
+    "wall_s": 1739,
+    "items_per_s": 8.28,
+    "p50_ms": 112
+   },
+   "ex1": {
+    "slot_f1_de": 44.9,
+    "slot_f1_en": 46.8,
+    "exact_frame_de": 32.2,
+    "exact_frame_en": 31.1,
+    "n": 2000,
+    "wall_s": 823,
+    "items_per_s": 2.43,
+    "p50_ms": 378
+   },
+   "vram_max_mib": 21956,
+   "vram_idle_mib": 97,
+   "fits_in_vram": true,
+   "load_s": 14.6,
+   "measured_by_t12_driver": true
+  },
+  {
    "arm": "winnow-12b",
    "model": "hf.co/EldanRing/Winnow-12B:Q8_0",
    "family": "Gemma 4 (LoRA)",

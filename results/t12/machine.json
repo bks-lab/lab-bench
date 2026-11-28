@@ -669,6 +669,64 @@
    "idle_vram_mib": 1697,
    "vram_note": "not run by the T12 driver: VRAM after loading with num_ctx 16384, no run peak",
    "load_note": "three loads after an unload, empty prompt, num_ctx 16384, wall time of the HTTP call from the Mac; the file is in the OS cache after the run, so this is a warm-disk load"
+  },
+  "inkling-2-mini": {
+   "arm": "inkling-2-mini",
+   "model": "inkling-2-mini:26b-a5b",
+   "class": "moe",
+   "template": "inkling2",
+   "digest": "7a228e6f7e559f9de447e4b5b7d0127b64b5747e18034d64e46e5908027cb8ba",
+   "quantization": "IQ4_NL",
+   "parameter_size": "26.1B",
+   "file_bytes": 19019130321,
+   "runtime": "ollama 0.40.19",
+   "host": "hssgpu01-rtx4090-vfio:11434",
+   "started": "2026-11-28T18:54:34.868Z",
+   "idle_vram_mib": 97,
+   "template_check": {
+    "question": "massive-0-de scenario",
+    "chat_prompt_tokens": 143,
+    "raw_prompt_tokens": 146,
+    "diff": 3,
+    "chat_first": "",
+    "raw_first": "A"
+   },
+   "load_ms": null,
+   "ps_size_bytes": 1719863868,
+   "ps_size_vram_bytes": 1719863868,
+   "ps_context_length": 16384,
+   "loaded_vram_mib": 21756,
+   "probe": [
+    {
+     "prefix": "",
+     "median_mass": 0.9998,
+     "file": "results/route1/inkling-2-mini/2026-11-28-run1-probe.jsonl"
+    }
+   ],
+   "prefix": "",
+   "route1_format_failure": false,
+   "route1": {
+    "wall_s": 1739,
+    "vram_max_mib": 21956,
+    "vram_samples": 86,
+    "ps_size_bytes": 2787712695,
+    "ps_size_vram_bytes": 2787712695
+   },
+   "ex1": {
+    "wall_s": 823,
+    "vram_max_mib": 20338,
+    "vram_samples": 41,
+    "ps_size_bytes": 1542004407,
+    "ps_size_vram_bytes": 1542004407
+   },
+   "finished": "2026-11-28T19:38:55.315Z",
+   "load_wall_ms": [
+    14602,
+    15059,
+    13922
+   ],
+   "load_wall_ms_median": 14602,
+   "load_note": "three loads after an unload, empty prompt, num_ctx 16384, wall time of the HTTP call from the Mac; the file is in the OS cache after the run, so this is a warm-disk load"
   }
  }
 }
