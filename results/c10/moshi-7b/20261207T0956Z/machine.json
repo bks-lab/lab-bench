@@ -1,0 +1,18 @@
+{
+ "host": "hssgpu01",
+ "os": "Ubuntu 24.04.5 LTS",
+ "kernel": "6.8.0-151-generic",
+ "cpu": "AMD Ryzen 9 7900 12-Core Processor",
+ "vcpus": 6,
+ "ram_gb": 19.5,
+ "gpu": "NVIDIA GeForce RTX 4090, 595.112.07, 450.00 W, 210 MHz, 405 MHz",
+ "cuda": "CUDA Version: 13.2",
+ "weights": "kyutai/moshiko-pytorch-bf16",
+ "weights_revision": "2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+ "code": "kyutai-labs/moshi (PyPI moshi)",
+ "code_commits": {
+  "sophon": "2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6",
+  "haru": "69442f20726c72d72c43e8ed09328dfe2aec1772",
+  "personaplex": "3428dfd95309a7f3c84fd93259ded0f810d1ff91"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "weights": "higurashi-ai/Haru-4B",
+ "code": "higurashi-ai/Haru haru.server (local backend)",
+ "wire": "moshi",
+ "url": "ws://127.0.0.1:8998/api/chat",
+ "haru": {
+  "reference": "$C10_HOME/repo/cases/c10/ref/haru_reference.wav",
+  "cards": "$C10_HOME/repo/bench/c10/arms/haru_cards.json"
+ },
+ "start": "cd /tmp && HF_HUB_CACHE=/opt/hf-cache/hub setsid nohup $C10_HOME/.venv-haru/bin/python -m haru.server --hf-repo higurashi-ai/Haru-4B --host 127.0.0.1 --port 8998 --max-sessions 16 --seed 1234 > $C10_HOME/logs/server_haru.log 2>&1 < /dev/null & echo $! > $C10_HOME/logs/server_haru.pid",
+ "stop": "kill $(cat $C10_HOME/logs/server_haru.pid)",
+ "health": "curl -sf 127.0.0.1:8998/api/ready | grep -q '\"ready\": true'",
+ "arm": "haru-4b",
+ "note_cwd": "started from /tmp: a folder named haru in the working directory shadows the installed package and its assets"
+}

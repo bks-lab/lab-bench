@@ -1,0 +1,31 @@
+id	kind	keywords_de	keywords_en	de	en
+f01	fact	Berlin	Berlin	Was ist die Hauptstadt von Deutschland?	What is the capital of Germany?
+f02	fact	sieben|7	seven|7	Wie viele Tage hat eine Woche?	How many days are there in a week?
+f03	fact	Paris	Paris	In welcher Stadt steht der Eiffelturm?	In which city is the Eiffel Tower?
+f04	fact	vier|4	four|4	Was ist zwei plus zwei?	What is two plus two?
+f05	fact	Rhein	Rhine	Welcher große Fluss fließt durch Köln?	Which big river flows through Cologne?
+f06	fact	Sauerstoff	oxygen	Welches Gas brauchen Menschen zum Atmen?	Which gas do people need to breathe?
+f07	fact	zwölf|12	twelve|12	Wie viele Monate hat ein Jahr?	How many months are there in a year?
+f08	fact	Jupiter	Jupiter	Welcher ist der größte Planet in unserem Sonnensystem?	Which is the largest planet in our solar system?
+f09	fact	Wasser	water	Was entsteht, wenn Eis schmilzt?	What do you get when ice melts?
+f10	fact	Goethe	Goethe	Wer hat den Faust geschrieben?	Who wrote Faust?
+f11	fact	blau	blue	Welche Farbe hat der Himmel an einem klaren Tag?	What colour is the sky on a clear day?
+f12	fact	sechzig|60	sixty|60	Wie viele Minuten hat eine Stunde?	How many minutes are there in an hour?
+f13	fact	Euro	euro	Mit welcher Währung bezahlt man in Frankreich?	Which currency do people pay with in France?
+f14	fact	Pazifik|Pazifisch	Pacific	Welcher ist der größte Ozean der Erde?	Which is the largest ocean on Earth?
+f15	fact	acht|8	eight|8	Wie viele Beine hat eine Spinne?	How many legs does a spider have?
+f16	fact	hundert|100	hundred|100	Bei wie viel Grad Celsius kocht Wasser?	At how many degrees Celsius does water boil?
+f17	fact	Zahnarzt|Zahnärztin	dentist	Zu welchem Arzt geht man mit Zahnschmerzen?	Which doctor do you see with a toothache?
+f18	fact	Mittwoch	Wednesday	Welcher Tag kommt nach Dienstag?	Which day comes after Tuesday?
+f19	fact	neun|9	nine|9	Was ist drei mal drei?	What is three times three?
+f20	fact	Winter	winter	In welcher Jahreszeit ist Weihnachten in Deutschland?	In which season is Christmas in Germany?
+s01	service	-	-	Guten Tag, ich möchte einen Termin für eine Zahnreinigung vereinbaren.	Hello, I would like to book an appointment for a teeth cleaning.
+s02	service	-	-	Ich habe morgen um zehn einen Termin und muss ihn leider absagen.	I have an appointment tomorrow at ten and I need to cancel it.
+s03	service	-	-	Wann haben Sie am Freitag geöffnet?	When are you open on Friday?
+s04	service	-	-	Ich habe seit gestern starke Zahnschmerzen, was soll ich tun?	I have had a bad toothache since yesterday, what should I do?
+s05	service	-	-	Kann ich mein Rezept telefonisch bestellen?	Can I order my prescription by phone?
+s06	service	-	-	Ich bin neu in der Stadt und suche eine Praxis für meine Familie.	I am new in town and I am looking for a practice for my family.
+s07	service	-	-	Können Sie mir sagen, wie ich zu Ihnen komme?	Can you tell me how to get to you?
+s08	service	-	-	Mein Kind hat sich einen Zahn abgebrochen, ist das ein Notfall?	My child has broken a tooth, is that an emergency?
+s09	service	-	-	Ich möchte meinen Termin von Montag auf Donnerstag verschieben.	I would like to move my appointment from Monday to Thursday.
+s10	service	-	-	Brauche ich für den ersten Termin eine Überweisung?	Do I need a referral for the first appointment?

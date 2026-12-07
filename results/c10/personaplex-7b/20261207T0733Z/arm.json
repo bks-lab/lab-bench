@@ -1,0 +1,14 @@
+{
+ "weights": "nvidia/personaplex-7b-v1",
+ "code": "NVIDIA/personaplex (moshi fork)",
+ "wire": "moshi",
+ "url": "wss://127.0.0.1:8998/api/chat",
+ "query": {
+  "voice_prompt": "NATF2.pt",
+  "text_prompt": "You are a friendly receptionist and helpful voice assistant. Keep answers short. Always reply in the same language the caller speaks."
+ },
+ "start": "cd $HOME/s2s && HF_HUB_CACHE=/opt/hf-cache/hub setsid nohup .venv-moshi/bin/python -m moshi.server --host 127.0.0.1 --port 8998 --ssl $HOME/s2s/ssl > $C10_HOME/logs/server_pp.log 2>&1 < /dev/null & echo $! > $C10_HOME/logs/server_pp.pid",
+ "stop": "kill $(cat $C10_HOME/logs/server_pp.pid)",
+ "health": "curl -skf -m2 https://127.0.0.1:8998/ -o /dev/null",
+ "arm": "personaplex-7b"
+}

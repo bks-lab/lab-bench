@@ -3,7 +3,7 @@
 A repeatable test bench for the CV-to-posting match: does an open model, run
 locally or hosted in the EU, answer the match questions as well as Jev?
 Since then it grew into BKS-Lab's general bench for local models: tool
-families compared per task (tool map) and capability tests C1 to C9
+families compared per task (tool map) and capability tests C1 to C10
 (retrieval, speech, invoice extraction and more, see
 [plan/ROADMAP.md](plan/ROADMAP.md)).
 
@@ -73,7 +73,7 @@ The full route1 and ex1 run is one command per machine:
 (GLiNER on the GPU machine).
 
 A second family is preregistered and mostly run (seven of nine tests):
-**capabilities of a local workstation**, C1 to C9. These tests do not
+**capabilities of a local workstation**, C1 to C10. These tests do not
 compare against Jev. They ask what one in-house PC (RTX 4090, 24 GB) with
 open models does on German business tasks: retrieval for RAG, speech to
 text, invoice fields from rendered e-invoices, structured output and tool
@@ -142,6 +142,14 @@ run, see its findings):
   0.738, gliner2.5-multi 0.649, gliner-multi-pii 0.444, Presidio 0.300, regex
   0.150. The capability map shows gemma4-12b (9.2 GB). A human audit is still
   open. [findings.md](results/c9/findings.md)
+- **C10 open full-duplex voice models:** four open speech-to-speech models on
+  30 German and 30 English spoken prompts (and the German ones in telephone
+  band), synthetic Piper voices. Only Sophon-Realtime-4B-Flash holds a German
+  conversation (12 of 20 German facts, 16 of 20 English, 8 sessions without
+  underrun), but answers German after about 2 s because its end-of-turn check
+  knows English and Chinese only. PersonaPlex-7B and Moshi-7B answer in
+  English only and serve one conversation at a time; Haru-4B gave no usable
+  conversation. Not in the capability map. [findings.md](results/c10/findings.md)
 
 ### Short tests on route1 (T2, T9, T10)
 
@@ -170,7 +178,7 @@ the result rows and the register `plan/toolmap-plan.yaml`. It recounts the
 route1 and pv1 accuracies from the rows and stops if they differ from the
 reports.
 
-The capability tests C1 to C9 compare no tool families, so they sit apart,
+The capability tests C1 to C10 compare no tool families, so they sit apart,
 under `capabilities`: one row per test with a single cell `local`, measured
 from `results/capabilities.json` (written by `bench/score-cap.py`) or
 planned with its design.

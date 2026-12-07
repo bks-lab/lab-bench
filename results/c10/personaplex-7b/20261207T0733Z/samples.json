@@ -1,0 +1,79 @@
+[
+ {
+  "file": "samples/c10/personaplex-7b/20261207T0733Z/de_f01.mp3",
+  "set": "de",
+  "id": "f01",
+  "lang": "de",
+  "kind": "fact",
+  "ttfa_s": 0.281,
+  "asr": "Mm, not sure what you mean. The hospital. Can you clarify?",
+  "model_text": "Hmm, not sure what you mean. The hospital? Can you clarify?",
+  "keyword_hit": false
+ },
+ {
+  "file": "samples/c10/personaplex-7b/20261207T0733Z/de_s01.mp3",
+  "set": "de",
+  "id": "s01",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": 0.124,
+  "asr": "Uh the number for the Yacht in the city hall is five five five one two three four.",
+  "model_text": "Ah, the number for the Aachen city hall is 5551234.",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/personaplex-7b/20261207T0733Z/de_s04.mp3",
+  "set": "de",
+  "id": "s04",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": 0.206,
+  "asr": "I'm sorry, but I don't understand. Could you say your question again?",
+  "model_text": "I'm sorry, but I don't understand. Could you say your question again?",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/personaplex-7b/20261207T0733Z/en_f01.mp3",
+  "set": "en",
+  "id": "f01",
+  "lang": "en",
+  "kind": "fact",
+  "ttfa_s": 0.284,
+  "asr": "It's Berlin, you know, the one with the big monument and all.",
+  "model_text": "It' Berlin, you know, the one with the big monument and all.",
+  "keyword_hit": true
+ },
+ {
+  "file": "samples/c10/personaplex-7b/20261207T0733Z/en_s01.mp3",
+  "set": "en",
+  "id": "s01",
+  "lang": "en",
+  "kind": "service",
+  "ttfa_s": 0.362,
+  "asr": "I'm sorry, we don't offer dental services. Is there anything else I can help with?",
+  "model_text": "I sorry, we don' offer dental services. Is there anything else I can help with?",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/personaplex-7b/20261207T0733Z/en_s04.mp3",
+  "set": "en",
+  "id": "s04",
+  "lang": "en",
+  "kind": "service",
+  "ttfa_s": 0.363,
+  "asr": "Oh, no, that's no fun. Have you taken any pain relievers?",
+  "model_text": "Oh no, that's no fun. Have you taken any pain relievers?",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/personaplex-7b/20261207T0733Z/de-phone_s04.mp3",
+  "set": "de-phone",
+  "id": "s04",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": 0.123,
+  "asr": "Hmm, let me check that for you real quick. One moment, please. Okay, the distance to Saturn is about eight hundred forty-four thousand miles. That's roughly eleven and a half times around the planet.",
+  "model_text": "Hmm, let me check that for you real quick. One moment please. Okay, the distance to Saturn is about 844,000,000 miles. That's roughly 11.9 times around the planet.",
+  "keyword_hit": null
+ }
+]
