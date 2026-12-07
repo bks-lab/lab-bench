@@ -1,0 +1,1 @@
+{"idle_vram_mib": 1, "note": "corrected: the server of the trial run 20261207T0731Z was still up when this run started (bug in the stop command), so the recorded idle value (idle.recorded.json, 19376 MiB) is that server; 1 MiB is the idle value measured after the VM restart at 07:30 UTC"}

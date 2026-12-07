@@ -1,0 +1,79 @@
+[
+ {
+  "file": "samples/c10/sophon-4b-flash/20261207T0447Z/de_f01.mp3",
+  "set": "de",
+  "id": "f01",
+  "lang": "de",
+  "kind": "fact",
+  "ttfa_s": 1.912,
+  "asr": "Berlin ist die Hauptstadt Deutschlands.",
+  "model_text": "Berlin ist die Hauptstadt Deutschlands.",
+  "keyword_hit": true
+ },
+ {
+  "file": "samples/c10/sophon-4b-flash/20261207T0447Z/de_s01.mp3",
+  "set": "de",
+  "id": "s01",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": 1.959,
+  "asr": "Guten Tag, ich kann Ihnen gerne helfen, einen Termin für eine Zahnreinigung zu vereinbaren. Bitte geben Sie mir Ihren Namen, Ihre Telefonnummer und die gewünschte Terminwoche an.",
+  "model_text": "Guten Tag, ich kann Ihnen gerne helfen, einen Termin für eine Zahnreinigung zu vereinbaren. Bitte geben Sie mir Ihren Namen, Ihre Telefonnummer und die gewünschte Terminwoche an.",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/sophon-4b-flash/20261207T0447Z/de_s04.mp3",
+  "set": "de",
+  "id": "s04",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": 1.964,
+  "asr": "Das ist ernst. Du solltest sofort einen Arzt aufsuchen oder den Notdienst rufen. Bei starken Zahn- oder Kierschmerzen, besonders wenn sie plötzlich auftreten, kann das ein Zeichen für eine gefährliche Erkrankung sein.",
+  "model_text": "Das ist ernst. Du solltest sofort einen Arzt aufsuchen oder den Notdienst rufen. Bei starken Zahn- oder Kieferschmerzen, besonders wenn sie plötzlich auftreten, kann das ein Zeichen für eine gefährliche Erkrankung sein.",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/sophon-4b-flash/20261207T0447Z/en_f01.mp3",
+  "set": "en",
+  "id": "f01",
+  "lang": "en",
+  "kind": "fact",
+  "ttfa_s": 0.212,
+  "asr": "Berlin is the capital of Germany.",
+  "model_text": "Berlin is the capital of Germany.",
+  "keyword_hit": true
+ },
+ {
+  "file": "samples/c10/sophon-4b-flash/20261207T0447Z/en_s01.mp3",
+  "set": "en",
+  "id": "s01",
+  "lang": "en",
+  "kind": "service",
+  "ttfa_s": 0.089,
+  "asr": "I can't book appointments for you, but I can help you find a dentist or dental clinic. Would you like me to suggest some options or help you call one?",
+  "model_text": "I can't book appointments for you, but I can help you find a dentist or dental clinic. Would you like me to suggest some options or help you call one?",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/sophon-4b-flash/20261207T0447Z/en_s04.mp3",
+  "set": "en",
+  "id": "s04",
+  "lang": "en",
+  "kind": "service",
+  "ttfa_s": 0.252,
+  "asr": "I'm sorry to hear you're feeling unwell. Have you tried taking over the counter pain relievers like ibuprofen or acetaminophen? If you're in pain, it's best to see a doctor as soon as possible, especially if it gets worse or you feel dizzy, nauseous, or can't keep food down.",
+  "model_text": "I'm sorry to hear you're feeling unwell. Have you tried taking over-the-counter pain relievers like ibuprofen or acetaminophen? If you're in pain, it's best to see a doctor as soon as possible, especially if it gets worse or you feel dizzy, nauseous, or can't keep food down.",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/sophon-4b-flash/20261207T0447Z/de-phone_s04.mp3",
+  "set": "de-phone",
+  "id": "s04",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": 1.794,
+  "asr": "Wenn du seit gestern starken Zahnschmerzen hast, solltest du unverzüglich einen Zahnarzt aufsuchen. Es kann eine Entzündung, eine Karies oder eine andere Erkrankung sein, die behandelt werden muss.",
+  "model_text": "Wenn du seit gestern starken Zahnschmerzen hast, solltest du unverzüglich einen Zahnarzt aufsuchen. Es kann eine Entzündung, eine Karies oder eine andere Erkrankung sein, die behandelt werden muss.",
+  "keyword_hit": null
+ }
+]

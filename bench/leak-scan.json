@@ -183,6 +183,34 @@
       {
         "path": "^hf/(build|test_build)\\.py$|^hf/CARD\\.md$|^hf/publish\\.sh$|^hf/space/(index\\.html|README\\.md)$|^hf/c3/(build|test_c3_build)\\.py$|^hf/c3/CARD\\.md$|^hf/c3/space/(index\\.html|README\\.md)$",
         "reason": "export to the Hugging Face datasets bks-lab/lab-bench-results and bks-lab/xrechnung-invoice-fields, their cards, the two static Spaces and the upload script"
+      },
+      {
+        "path": "^bench/c10/arms/[a-z0-9_-]+\\.json$",
+        "reason": "C10 arm files: server start, health and stop commands, protocol and settings per model"
+      },
+      {
+        "path": "^cases/c10/(make\\.sh|prompts\\.tsv)$",
+        "reason": "C10 prompt texts with reference keywords, and the script that synthesises them with open Piper voices"
+      },
+      {
+        "path": "^cases/c10/wav/(de|en|de-phone)/[fs][0-9]{2}\\.wav$",
+        "reason": "C10 prompt audio, synthetic open voices (Piper Thorsten CC0, LJ Speech public domain), hashes in manifest.json"
+      },
+      {
+        "path": "^cases/c10/ref/haru_reference\\.wav$",
+        "reason": "reference voice clip for Haru: one FLEURS de_de test utterance (CC BY 4.0), source in cases/c10/ref/README.md"
+      },
+      {
+        "path": "^hf/c10/(build\\.py|CARD\\.md)$",
+        "reason": "builder and card of the C10 Hugging Face dataset; not wired into hf/publish.sh"
+      },
+      {
+        "path": "^results/c10/[a-z0-9-]+/[0-9]{8}T[0-9]{4}Z/[a-z-]+(\\.recorded)?\\.(json|jsonl|csv|md)$",
+        "reason": "C10 run records: conversation rows, ASR, scores, GPU samples, machine record, idle and load values; ladder-without-session-close.jsonl keeps the first Sophon ladder (plan/c10.md)"
+      },
+      {
+        "path": "^samples/c10/[a-z0-9-]+/[0-9]{8}T[0-9]{4}Z/(de|en|de-phone)_[fs][0-9]{2}\\.mp3$",
+        "reason": "C10 listening samples (bench/c10/samples.py): synthetic prompt voice and model output only, a fixed subset of seven dialogs per run; kept out of results/ because the scan cannot check binaries there"
       }
     ]
   },

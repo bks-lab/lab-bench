@@ -8,3 +8,6 @@ __pycache__/
 # machine-specific settings and private inputs, never committed (README, "Local settings")
 bench/local.env
 private/
+# C10: full dialog WAVs stay on the machine; the MP3 listening samples are kept (bench/c10/samples.py)
+results/c10/*/*/wav/
+cases/c10/voices/

@@ -1,0 +1,79 @@
+[
+ {
+  "file": "samples/c10/haru-4b/20261207T0857Z/de_f01.mp3",
+  "set": "de",
+  "id": "f01",
+  "lang": "de",
+  "kind": "fact",
+  "ttfa_s": 1.718,
+  "asr": "The Western made it hole, huh?",
+  "model_text": "",
+  "keyword_hit": false
+ },
+ {
+  "file": "samples/c10/haru-4b/20261207T0857Z/de_s01.mp3",
+  "set": "de",
+  "id": "s01",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": 0.278,
+  "asr": "Ja, maar det var um kan wel med.",
+  "model_text": "",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/haru-4b/20261207T0857Z/de_s04.mp3",
+  "set": "de",
+  "id": "s04",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": 0.516,
+  "asr": "The Garten is so far from Haru.",
+  "model_text": "",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/haru-4b/20261207T0857Z/en_f01.mp3",
+  "set": "en",
+  "id": "f01",
+  "lang": "en",
+  "kind": "fact",
+  "ttfa_s": 0.919,
+  "asr": "Derli.",
+  "model_text": "Berlin.",
+  "keyword_hit": true
+ },
+ {
+  "file": "samples/c10/haru-4b/20261207T0857Z/en_s01.mp3",
+  "set": "en",
+  "id": "s01",
+  "lang": "en",
+  "kind": "service",
+  "ttfa_s": 4.283,
+  "asr": "Hi.",
+  "model_text": "",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/haru-4b/20261207T0857Z/en_s04.mp3",
+  "set": "en",
+  "id": "s04",
+  "lang": "en",
+  "kind": "service",
+  "ttfa_s": 4.439,
+  "asr": "Good question. To get the best service from Haru, you need to tell Haru what to do. Tell Haru your name and the reason you want to call.",
+  "model_text": "Good question.  To get the best service from Haru,  you  need to tell Haru what to do.  Tell Haru your name and  the reason you want to call.",
+  "keyword_hit": null
+ },
+ {
+  "file": "samples/c10/haru-4b/20261207T0857Z/de-phone_s04.mp3",
+  "set": "de-phone",
+  "id": "s04",
+  "lang": "de",
+  "kind": "service",
+  "ttfa_s": null,
+  "asr": null,
+  "model_text": "",
+  "keyword_hit": null
+ }
+]

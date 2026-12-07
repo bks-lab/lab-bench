@@ -1,0 +1,10 @@
+{
+ "weights": "kyutai/moshiko-pytorch-bf16",
+ "code": "kyutai-labs/moshi (PyPI moshi)",
+ "wire": "moshi",
+ "url": "ws://127.0.0.1:8998/api/chat",
+ "start": "cd $C10_HOME && HF_HUB_CACHE=/opt/hf-cache/hub setsid nohup .venv-moshi/bin/python -m moshi.server --hf-repo kyutai/moshiko-pytorch-bf16 --host 127.0.0.1 --port 8998 > logs/server_moshi.log 2>&1 < /dev/null & echo $! > logs/server_moshi.pid",
+ "stop": "kill $(ss -ltnpH \"sport = :8998\" | grep -o \"pid=[0-9]*\" | cut -d= -f2) 2>/dev/null; sleep 3",
+ "health": "curl -sf -m2 http://127.0.0.1:8998/ -o /dev/null",
+ "arm": "moshi-7b"
+}

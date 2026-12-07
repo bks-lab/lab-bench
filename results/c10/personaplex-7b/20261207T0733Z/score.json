@@ -1,0 +1,295 @@
+{
+ "arm": "personaplex-7b",
+ "run": "20261207T0733Z",
+ "load_s": 30.2,
+ "server_ready": 1,
+ "vram_peak_mib": 23895.0,
+ "vram_idle_mib": 1,
+ "vram_above_idle_mib": 23894.0,
+ "single": {
+  "all": {
+   "n": 90,
+   "failed": 0,
+   "errors": [],
+   "answered": 89,
+   "ttfa_median": [
+    0.283,
+    0.282,
+    0.361
+   ],
+   "ttfa_p95": [
+    0.748,
+    0.442,
+    2.025
+   ],
+   "ttfa_p95_censored": 1.062,
+   "underrun_share": 0.0,
+   "connect_p95": 2.948,
+   "underrun_share_worst": 0,
+   "talked_during_prompt": 1,
+   "keyword_hits": [
+    17,
+    60
+   ],
+   "lang_ok": [
+    30,
+    89
+   ],
+   "joules_per_conv_min": 8740.8,
+   "watts_mean": 138.5
+  },
+  "de": {
+   "n": 30,
+   "failed": 0,
+   "errors": [],
+   "answered": 29,
+   "ttfa_median": [
+    0.206,
+    0.202,
+    0.282
+   ],
+   "ttfa_p95": [
+    2.025,
+    0.284,
+    2.763
+   ],
+   "ttfa_p95_censored": 2.474,
+   "underrun_share": 0.0,
+   "connect_p95": 2.938,
+   "underrun_share_worst": 0,
+   "talked_during_prompt": 0,
+   "keyword_hits": [
+    0,
+    20
+   ],
+   "lang_ok": [
+    0,
+    29
+   ],
+   "joules_per_conv_min": 8723.8,
+   "watts_mean": 138.5
+  },
+  "en": {
+   "n": 30,
+   "failed": 0,
+   "errors": [],
+   "answered": 30,
+   "ttfa_median": [
+    0.363,
+    0.362,
+    0.364
+   ],
+   "ttfa_p95": [
+    0.442,
+    0.406,
+    0.524
+   ],
+   "ttfa_p95_censored": 0.442,
+   "underrun_share": 0.0,
+   "connect_p95": 2.948,
+   "underrun_share_worst": 0,
+   "talked_during_prompt": 0,
+   "keyword_hits": [
+    17,
+    20
+   ],
+   "lang_ok": [
+    30,
+    30
+   ],
+   "joules_per_conv_min": 8742.6,
+   "watts_mean": 138.5
+  },
+  "de-phone": {
+   "n": 30,
+   "failed": 0,
+   "errors": [],
+   "answered": 30,
+   "ttfa_median": [
+    0.244,
+    0.203,
+    0.283
+   ],
+   "ttfa_p95": [
+    0.736,
+    0.362,
+    1.241
+   ],
+   "ttfa_p95_censored": 0.736,
+   "underrun_share": 0.0,
+   "connect_p95": 2.946,
+   "underrun_share_worst": 0,
+   "talked_during_prompt": 1,
+   "keyword_hits": [
+    0,
+    20
+   ],
+   "lang_ok": [
+    0,
+    30
+   ],
+   "joules_per_conv_min": 8710.5,
+   "watts_mean": 138.3
+  }
+ },
+ "connect_single_median": 2.936,
+ "ladder": {
+  "1": {
+   "n": 3,
+   "failed": 0,
+   "errors": [],
+   "answered": 3,
+   "ttfa_median": [
+    0.284,
+    0.204,
+    0.603
+   ],
+   "ttfa_p95": [
+    0.571,
+    0.204,
+    0.603
+   ],
+   "ttfa_p95_censored": 0.571,
+   "underrun_share": 0.0,
+   "connect_p95": 2.974,
+   "underrun_share_worst": 0,
+   "talked_during_prompt": 0,
+   "keyword_hits": [
+    0,
+    3
+   ],
+   "lang_ok": [
+    0,
+    3
+   ],
+   "joules_per_conv_min": 8449.7,
+   "watts_mean": 140.8,
+   "meets": true
+  },
+  "2": {
+   "n": 6,
+   "failed": 0,
+   "errors": [],
+   "answered": 6,
+   "ttfa_median": [
+    0.242,
+    0.124,
+    0.283
+   ],
+   "ttfa_p95": [
+    0.283,
+    0.244,
+    0.283
+   ],
+   "ttfa_p95_censored": 0.283,
+   "underrun_share": 0.0,
+   "connect_p95": 23.805,
+   "underrun_share_worst": 0,
+   "talked_during_prompt": 0,
+   "keyword_hits": [
+    0,
+    6
+   ],
+   "lang_ok": [
+    0,
+    6
+   ],
+   "joules_per_conv_min": 4601.6,
+   "watts_mean": 141.1,
+   "meets": false
+  },
+  "4": {
+   "n": 12,
+   "failed": 0,
+   "errors": [],
+   "answered": 12,
+   "ttfa_median": [
+    0.204,
+    0.203,
+    0.282
+   ],
+   "ttfa_p95": [
+    0.319,
+    0.24,
+    0.363
+   ],
+   "ttfa_p95_censored": 0.319,
+   "underrun_share": 0.0,
+   "connect_p95": 60.696,
+   "underrun_share_worst": 0,
+   "talked_during_prompt": 0,
+   "keyword_hits": [
+    0,
+    12
+   ],
+   "lang_ok": [
+    0,
+    12
+   ],
+   "joules_per_conv_min": 2421.3,
+   "watts_mean": 142.0,
+   "meets": false
+  },
+  "8": {
+   "n": 24,
+   "failed": 17,
+   "errors": [
+    "TimeoutError: "
+   ],
+   "answered": 7,
+   "ttfa_median": [
+    0.202,
+    0.202,
+    0.202
+   ],
+   "ttfa_p95": [
+    0.257,
+    0.202,
+    0.281
+   ],
+   "ttfa_p95_censored": 0.257,
+   "underrun_share": 0.0,
+   "connect_p95": 111.504,
+   "underrun_share_worst": 0,
+   "talked_during_prompt": 0,
+   "keyword_hits": [
+    0,
+    7
+   ],
+   "lang_ok": [
+    0,
+    7
+   ],
+   "joules_per_conv_min": 2743.0,
+   "watts_mean": 63.6,
+   "meets": false
+  },
+  "16": {
+   "n": 48,
+   "failed": 48,
+   "errors": [
+    "TimeoutError: "
+   ],
+   "answered": 0,
+   "ttfa_median": null,
+   "ttfa_p95": null,
+   "ttfa_p95_censored": null,
+   "underrun_share": null,
+   "connect_p95": null,
+   "underrun_share_worst": null,
+   "talked_during_prompt": 0,
+   "keyword_hits": [
+    0,
+    0
+   ],
+   "lang_ok": [
+    0,
+    0
+   ],
+   "joules_per_conv_min": null,
+   "watts_mean": 14.1,
+   "meets": false
+  }
+ },
+ "capacity": 1
+}

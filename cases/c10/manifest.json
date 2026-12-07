@@ -1,0 +1,1145 @@
+{
+ "test": "c10",
+ "voices": {
+  "de": "Piper 1.9.0 de_DE-thorsten-medium (data CC0)",
+  "en": "Piper 1.9.0 en_US-ljspeech-high (data public domain)"
+ },
+ "format": "24 kHz mono 16-bit PCM WAV",
+ "items": [
+  {
+   "set": "de",
+   "id": "f01",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Was ist die Hauptstadt von Deutschland?",
+   "keywords": [
+    "Berlin"
+   ],
+   "wav": "wav/de/f01.wav",
+   "seconds": 1.939,
+   "sha256": "89778b6ce8a665d84225a5d00980afa95e897ffc91e5863939cf63abc4c4c739"
+  },
+  {
+   "set": "de",
+   "id": "f02",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wie viele Tage hat eine Woche?",
+   "keywords": [
+    "sieben",
+    "7"
+   ],
+   "wav": "wav/de/f02.wav",
+   "seconds": 1.916,
+   "sha256": "d8f65bcbdb70949953bc169887a6065ef3e27303b5f965b936509db9d35e9375"
+  },
+  {
+   "set": "de",
+   "id": "f03",
+   "kind": "fact",
+   "lang": "de",
+   "text": "In welcher Stadt steht der Eiffelturm?",
+   "keywords": [
+    "Paris"
+   ],
+   "wav": "wav/de/f03.wav",
+   "seconds": 2.067,
+   "sha256": "b1868df041e46ebb4d57ffa869de443b1d276e4cb2074b844a264c1f9488a31a"
+  },
+  {
+   "set": "de",
+   "id": "f04",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Was ist zwei plus zwei?",
+   "keywords": [
+    "vier",
+    "4"
+   ],
+   "wav": "wav/de/f04.wav",
+   "seconds": 1.753,
+   "sha256": "e35ef636d59b46f0d4fd7827539194e3708ade773cadba58e87b146e832ed4e2"
+  },
+  {
+   "set": "de",
+   "id": "f05",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welcher große Fluss fließt durch Köln?",
+   "keywords": [
+    "Rhein"
+   ],
+   "wav": "wav/de/f05.wav",
+   "seconds": 2.136,
+   "sha256": "a38bc690d9466c7887dbdb968010edb2320a284067076b328a17b86d03c1d96c"
+  },
+  {
+   "set": "de",
+   "id": "f06",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welches Gas brauchen Menschen zum Atmen?",
+   "keywords": [
+    "Sauerstoff"
+   ],
+   "wav": "wav/de/f06.wav",
+   "seconds": 2.473,
+   "sha256": "48773fc4c64cea09f6560af3be92fd9fb9f56f386d6814d9b6bc09067487b790"
+  },
+  {
+   "set": "de",
+   "id": "f07",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wie viele Monate hat ein Jahr?",
+   "keywords": [
+    "zwölf",
+    "12"
+   ],
+   "wav": "wav/de/f07.wav",
+   "seconds": 1.916,
+   "sha256": "b0cb920d6e96e3fa34c7e6477f6ed6c1e9336d65b7a06a2d97fd17202bc62cf8"
+  },
+  {
+   "set": "de",
+   "id": "f08",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welcher ist der größte Planet in unserem Sonnensystem?",
+   "keywords": [
+    "Jupiter"
+   ],
+   "wav": "wav/de/f08.wav",
+   "seconds": 2.949,
+   "sha256": "b7e103240fd0312f979cc592906c9ef26d205b7ffb077ad58da473b16c624198"
+  },
+  {
+   "set": "de",
+   "id": "f09",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Was entsteht, wenn Eis schmilzt?",
+   "keywords": [
+    "Wasser"
+   ],
+   "wav": "wav/de/f09.wav",
+   "seconds": 1.834,
+   "sha256": "cca5541d0a16519c9e5ccfdc3f2fe44cf710ef0ec5eadf9fb7ab5f9aecb92e73"
+  },
+  {
+   "set": "de",
+   "id": "f10",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wer hat den Faust geschrieben?",
+   "keywords": [
+    "Goethe"
+   ],
+   "wav": "wav/de/f10.wav",
+   "seconds": 1.718,
+   "sha256": "45e41918eaea422ca439f8a4b2bb144fc2ac174f9b5df13b00f9e144ef529e3c"
+  },
+  {
+   "set": "de",
+   "id": "f11",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welche Farbe hat der Himmel an einem klaren Tag?",
+   "keywords": [
+    "blau"
+   ],
+   "wav": "wav/de/f11.wav",
+   "seconds": 2.403,
+   "sha256": "147d04709fd768bf69d770dbd76a230088dfa0e533461499f2afc22bb124f581"
+  },
+  {
+   "set": "de",
+   "id": "f12",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wie viele Minuten hat eine Stunde?",
+   "keywords": [
+    "sechzig",
+    "60"
+   ],
+   "wav": "wav/de/f12.wav",
+   "seconds": 1.997,
+   "sha256": "a6b84c9d5ef6b8d7e49f3509508283f5c669775b9e05fb820afd5ea6a3e7c976"
+  },
+  {
+   "set": "de",
+   "id": "f13",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Mit welcher Währung bezahlt man in Frankreich?",
+   "keywords": [
+    "Euro"
+   ],
+   "wav": "wav/de/f13.wav",
+   "seconds": 2.519,
+   "sha256": "288c3aff2cad4b49fbd327c493b2f4122dab14edd7009cebbb2eefbc27602a4f"
+  },
+  {
+   "set": "de",
+   "id": "f14",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welcher ist der größte Ozean der Erde?",
+   "keywords": [
+    "Pazifik",
+    "Pazifisch"
+   ],
+   "wav": "wav/de/f14.wav",
+   "seconds": 2.415,
+   "sha256": "d4a3ef45fb3867e0bb2b68e034bd63706f7c18af55e3578b6d2ba7d84e79c653"
+  },
+  {
+   "set": "de",
+   "id": "f15",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wie viele Beine hat eine Spinne?",
+   "keywords": [
+    "acht",
+    "8"
+   ],
+   "wav": "wav/de/f15.wav",
+   "seconds": 1.962,
+   "sha256": "d04741e58bf5031ccd55e1902ce7e263724dbd77e7fcfa723e410dd178503c3a"
+  },
+  {
+   "set": "de",
+   "id": "f16",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Bei wie viel Grad Celsius kocht Wasser?",
+   "keywords": [
+    "hundert",
+    "100"
+   ],
+   "wav": "wav/de/f16.wav",
+   "seconds": 2.485,
+   "sha256": "837502f63ec2376accdaa583609db02f6bfd5f7640a7fb34f42ff8bc44e1ce9c"
+  },
+  {
+   "set": "de",
+   "id": "f17",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Zu welchem Arzt geht man mit Zahnschmerzen?",
+   "keywords": [
+    "Zahnarzt",
+    "Zahnärztin"
+   ],
+   "wav": "wav/de/f17.wav",
+   "seconds": 2.496,
+   "sha256": "311e7156605590aeff1241f033ba6736bf04a454a1e6b5d6f25504f62ba9bed7"
+  },
+  {
+   "set": "de",
+   "id": "f18",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welcher Tag kommt nach Dienstag?",
+   "keywords": [
+    "Mittwoch"
+   ],
+   "wav": "wav/de/f18.wav",
+   "seconds": 1.776,
+   "sha256": "bc45134328f7192a1107fb099c068bb88536fe00ce7fe11ba0d420b8c8298d29"
+  },
+  {
+   "set": "de",
+   "id": "f19",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Was ist drei mal drei?",
+   "keywords": [
+    "neun",
+    "9"
+   ],
+   "wav": "wav/de/f19.wav",
+   "seconds": 1.463,
+   "sha256": "2a21ac41f6c7efb2bc78a97cf718589cb39021ea2a784f96e6fcfff26c2d9dac"
+  },
+  {
+   "set": "de",
+   "id": "f20",
+   "kind": "fact",
+   "lang": "de",
+   "text": "In welcher Jahreszeit ist Weihnachten in Deutschland?",
+   "keywords": [
+    "Winter"
+   ],
+   "wav": "wav/de/f20.wav",
+   "seconds": 2.995,
+   "sha256": "6e1b0a7753730bbb3b47f46ce69b10a16b74c53a0531c9a02fc32d62414a574c"
+  },
+  {
+   "set": "de",
+   "id": "s01",
+   "kind": "service",
+   "lang": "de",
+   "text": "Guten Tag, ich möchte einen Termin für eine Zahnreinigung vereinbaren.",
+   "keywords": [],
+   "wav": "wav/de/s01.wav",
+   "seconds": 3.541,
+   "sha256": "27ece157c12097b8d43ed9c318e4b7af6c6c207b43abac41f97a3c0f21c90dc6"
+  },
+  {
+   "set": "de",
+   "id": "s02",
+   "kind": "service",
+   "lang": "de",
+   "text": "Ich habe morgen um zehn einen Termin und muss ihn leider absagen.",
+   "keywords": [],
+   "wav": "wav/de/s02.wav",
+   "seconds": 3.425,
+   "sha256": "c0fdbf80111a7fd4799d4ddb4401cd8aba63ad8a97b9159496f5b202a1035ba6"
+  },
+  {
+   "set": "de",
+   "id": "s03",
+   "kind": "service",
+   "lang": "de",
+   "text": "Wann haben Sie am Freitag geöffnet?",
+   "keywords": [],
+   "wav": "wav/de/s03.wav",
+   "seconds": 2.02,
+   "sha256": "1b89e2156630c17e402d89cd171844a51ef26a270d255615c12f2d30ec71aa77"
+  },
+  {
+   "set": "de",
+   "id": "s04",
+   "kind": "service",
+   "lang": "de",
+   "text": "Ich habe seit gestern starke Zahnschmerzen, was soll ich tun?",
+   "keywords": [],
+   "wav": "wav/de/s04.wav",
+   "seconds": 3.193,
+   "sha256": "b97869068888421104177fc8f7681c3fe7e1cefcd5b32393076fe580d4361a72"
+  },
+  {
+   "set": "de",
+   "id": "s05",
+   "kind": "service",
+   "lang": "de",
+   "text": "Kann ich mein Rezept telefonisch bestellen?",
+   "keywords": [],
+   "wav": "wav/de/s05.wav",
+   "seconds": 2.183,
+   "sha256": "4de141613f1fc0d9278fc1d9c6c3e5eab3bfc9410334c64ba5db02a6b0e50603"
+  },
+  {
+   "set": "de",
+   "id": "s06",
+   "kind": "service",
+   "lang": "de",
+   "text": "Ich bin neu in der Stadt und suche eine Praxis für meine Familie.",
+   "keywords": [],
+   "wav": "wav/de/s06.wav",
+   "seconds": 3.553,
+   "sha256": "d903e3d024745c1968aedb14dd20e2890375623096abbef0f2799c058eed2812"
+  },
+  {
+   "set": "de",
+   "id": "s07",
+   "kind": "service",
+   "lang": "de",
+   "text": "Können Sie mir sagen, wie ich zu Ihnen komme?",
+   "keywords": [],
+   "wav": "wav/de/s07.wav",
+   "seconds": 2.217,
+   "sha256": "d0c5ed17e6b51303070bacbe46ffb757989462957223c04e5d82b52099f97c57"
+  },
+  {
+   "set": "de",
+   "id": "s08",
+   "kind": "service",
+   "lang": "de",
+   "text": "Mein Kind hat sich einen Zahn abgebrochen, ist das ein Notfall?",
+   "keywords": [],
+   "wav": "wav/de/s08.wav",
+   "seconds": 3.135,
+   "sha256": "8b2d580fc61fd2697234d7767c75feed817d8fef35ea5d3b8802496d7e3b1e7b"
+  },
+  {
+   "set": "de",
+   "id": "s09",
+   "kind": "service",
+   "lang": "de",
+   "text": "Ich möchte meinen Termin von Montag auf Donnerstag verschieben.",
+   "keywords": [],
+   "wav": "wav/de/s09.wav",
+   "seconds": 3.111,
+   "sha256": "2091821faee7e0b13230fe2d2ff18c60530dde0dfacd82d3f6a0ebcbe3073171"
+  },
+  {
+   "set": "de",
+   "id": "s10",
+   "kind": "service",
+   "lang": "de",
+   "text": "Brauche ich für den ersten Termin eine Überweisung?",
+   "keywords": [],
+   "wav": "wav/de/s10.wav",
+   "seconds": 2.566,
+   "sha256": "8588e99475de0da6161c8b26c3712111be6819069badc2e636c44e750f6a2899"
+  },
+  {
+   "set": "en",
+   "id": "f01",
+   "kind": "fact",
+   "lang": "en",
+   "text": "What is the capital of Germany?",
+   "keywords": [
+    "Berlin"
+   ],
+   "wav": "wav/en/f01.wav",
+   "seconds": 1.974,
+   "sha256": "75c5f7d4dc6463966031edee9992fa4302ca95e4e2c172769e2eeddfba168e87"
+  },
+  {
+   "set": "en",
+   "id": "f02",
+   "kind": "fact",
+   "lang": "en",
+   "text": "How many days are there in a week?",
+   "keywords": [
+    "seven",
+    "7"
+   ],
+   "wav": "wav/en/f02.wav",
+   "seconds": 1.869,
+   "sha256": "7da4946268b0ca15ed0cf3752328a7910ff89e006807afbe708ac1f58927bba8"
+  },
+  {
+   "set": "en",
+   "id": "f03",
+   "kind": "fact",
+   "lang": "en",
+   "text": "In which city is the Eiffel Tower?",
+   "keywords": [
+    "Paris"
+   ],
+   "wav": "wav/en/f03.wav",
+   "seconds": 2.009,
+   "sha256": "13a309ec4b8b0a89956f6b40bae0226b412e8067d0517f6a91cd12ccdec12c20"
+  },
+  {
+   "set": "en",
+   "id": "f04",
+   "kind": "fact",
+   "lang": "en",
+   "text": "What is two plus two?",
+   "keywords": [
+    "four",
+    "4"
+   ],
+   "wav": "wav/en/f04.wav",
+   "seconds": 1.416,
+   "sha256": "e14586a6aeab01d77cd0feceaaee16149f8349c3afe240afa3dd4a7c349a10f3"
+  },
+  {
+   "set": "en",
+   "id": "f05",
+   "kind": "fact",
+   "lang": "en",
+   "text": "Which big river flows through Cologne?",
+   "keywords": [
+    "Rhine"
+   ],
+   "wav": "wav/en/f05.wav",
+   "seconds": 2.241,
+   "sha256": "173b6e4e473a0c56a2ed6a170e007d266b355896262e1eea22e0014641866060"
+  },
+  {
+   "set": "en",
+   "id": "f06",
+   "kind": "fact",
+   "lang": "en",
+   "text": "Which gas do people need to breathe?",
+   "keywords": [
+    "oxygen"
+   ],
+   "wav": "wav/en/f06.wav",
+   "seconds": 2.101,
+   "sha256": "9f6b446712d48434c3d4923c06c02365aeb90d2ccb4358ae7ddfe3c330ba93bf"
+  },
+  {
+   "set": "en",
+   "id": "f07",
+   "kind": "fact",
+   "lang": "en",
+   "text": "How many months are there in a year?",
+   "keywords": [
+    "twelve",
+    "12"
+   ],
+   "wav": "wav/en/f07.wav",
+   "seconds": 2.043,
+   "sha256": "ee2c974ee14efc4c7003ea74dbd1b2f7e8fb9699fea06ee54746851f8fc65043"
+  },
+  {
+   "set": "en",
+   "id": "f08",
+   "kind": "fact",
+   "lang": "en",
+   "text": "Which is the largest planet in our solar system?",
+   "keywords": [
+    "Jupiter"
+   ],
+   "wav": "wav/en/f08.wav",
+   "seconds": 3.1,
+   "sha256": "76b9c6a4259e93efbb4cd03f141668c19fce048bda95c86263b8ee87644bdf2f"
+  },
+  {
+   "set": "en",
+   "id": "f09",
+   "kind": "fact",
+   "lang": "en",
+   "text": "What do you get when ice melts?",
+   "keywords": [
+    "water"
+   ],
+   "wav": "wav/en/f09.wav",
+   "seconds": 1.672,
+   "sha256": "c5b9ded5d123cc14bf2f77cf189e86d9b6b03ec81dd7cf297222cb6aed92dbb8"
+  },
+  {
+   "set": "en",
+   "id": "f10",
+   "kind": "fact",
+   "lang": "en",
+   "text": "Who wrote Faust?",
+   "keywords": [
+    "Goethe"
+   ],
+   "wav": "wav/en/f10.wav",
+   "seconds": 1.091,
+   "sha256": "12e0608c6429ae66f6477f107941905d11a8048480fa08b6b5fcf97f3f2e69ac"
+  },
+  {
+   "set": "en",
+   "id": "f11",
+   "kind": "fact",
+   "lang": "en",
+   "text": "What colour is the sky on a clear day?",
+   "keywords": [
+    "blue"
+   ],
+   "wav": "wav/en/f11.wav",
+   "seconds": 2.426,
+   "sha256": "bd4b2a7e62ea5902768093e4cbcce5a5d96ffe6abed2c2439c55ae65538fb86f"
+  },
+  {
+   "set": "en",
+   "id": "f12",
+   "kind": "fact",
+   "lang": "en",
+   "text": "How many minutes are there in an hour?",
+   "keywords": [
+    "sixty",
+    "60"
+   ],
+   "wav": "wav/en/f12.wav",
+   "seconds": 2.032,
+   "sha256": "2562d5891fe47f14ae75849a36887633ee7ff2f204253b4a553f3b741747a830"
+  },
+  {
+   "set": "en",
+   "id": "f13",
+   "kind": "fact",
+   "lang": "en",
+   "text": "Which currency do people pay with in France?",
+   "keywords": [
+    "euro"
+   ],
+   "wav": "wav/en/f13.wav",
+   "seconds": 2.752,
+   "sha256": "386c0a0d217d5bd12284755d9ded2b4896c15260bad2cf04650602788c492277"
+  },
+  {
+   "set": "en",
+   "id": "f14",
+   "kind": "fact",
+   "lang": "en",
+   "text": "Which is the largest ocean on Earth?",
+   "keywords": [
+    "Pacific"
+   ],
+   "wav": "wav/en/f14.wav",
+   "seconds": 1.916,
+   "sha256": "9c47cb9d1a63cc3242ddf940e09c4f95d83547df279c24bd6739e0bcea15ec5f"
+  },
+  {
+   "set": "en",
+   "id": "f15",
+   "kind": "fact",
+   "lang": "en",
+   "text": "How many legs does a spider have?",
+   "keywords": [
+    "eight",
+    "8"
+   ],
+   "wav": "wav/en/f15.wav",
+   "seconds": 2.206,
+   "sha256": "f6b3e6656c5a1542d1bc426d19a21a0fa73c696bd61a0b298b6384a24895ed46"
+  },
+  {
+   "set": "en",
+   "id": "f16",
+   "kind": "fact",
+   "lang": "en",
+   "text": "At how many degrees Celsius does water boil?",
+   "keywords": [
+    "hundred",
+    "100"
+   ],
+   "wav": "wav/en/f16.wav",
+   "seconds": 2.984,
+   "sha256": "c1110f29f1779bd7d484274a9dd7410745313744f5d0b3fd41b70aa1092bddf7"
+  },
+  {
+   "set": "en",
+   "id": "f17",
+   "kind": "fact",
+   "lang": "en",
+   "text": "Which doctor do you see with a toothache?",
+   "keywords": [
+    "dentist"
+   ],
+   "wav": "wav/en/f17.wav",
+   "seconds": 2.148,
+   "sha256": "3d59fc17012ba8f306a67ad5565e6b8ffe601f091d90bf01bdda52746b4c4c61"
+  },
+  {
+   "set": "en",
+   "id": "f18",
+   "kind": "fact",
+   "lang": "en",
+   "text": "Which day comes after Tuesday?",
+   "keywords": [
+    "Wednesday"
+   ],
+   "wav": "wav/en/f18.wav",
+   "seconds": 1.718,
+   "sha256": "809457fe6cac8e4f7d86be9ea5883e08236dda880b54ccd9f7932a0e65d5a376"
+  },
+  {
+   "set": "en",
+   "id": "f19",
+   "kind": "fact",
+   "lang": "en",
+   "text": "What is three times three?",
+   "keywords": [
+    "nine",
+    "9"
+   ],
+   "wav": "wav/en/f19.wav",
+   "seconds": 1.683,
+   "sha256": "bfb94a23869277cd7439f072c0d075cce6065f7f80f5a8d0ee5c165cf90e9262"
+  },
+  {
+   "set": "en",
+   "id": "f20",
+   "kind": "fact",
+   "lang": "en",
+   "text": "In which season is Christmas in Germany?",
+   "keywords": [
+    "winter"
+   ],
+   "wav": "wav/en/f20.wav",
+   "seconds": 2.287,
+   "sha256": "09da1a1a7cb8d2f3c291f1cb22c8da9ede87e2fc0e86320c057f2b86cf53291a"
+  },
+  {
+   "set": "en",
+   "id": "s01",
+   "kind": "service",
+   "lang": "en",
+   "text": "Hello, I would like to book an appointment for a teeth cleaning.",
+   "keywords": [],
+   "wav": "wav/en/s01.wav",
+   "seconds": 3.39,
+   "sha256": "96e2668c9db9838ad2ddb77a06b6c859b8b33369605ea91fa0dcc8fec9650589"
+  },
+  {
+   "set": "en",
+   "id": "s02",
+   "kind": "service",
+   "lang": "en",
+   "text": "I have an appointment tomorrow at ten and I need to cancel it.",
+   "keywords": [],
+   "wav": "wav/en/s02.wav",
+   "seconds": 3.437,
+   "sha256": "127ad738dd1d84fddb92f6c2eb600c234a945a82baf71bff522ae623f3c81469"
+  },
+  {
+   "set": "en",
+   "id": "s03",
+   "kind": "service",
+   "lang": "en",
+   "text": "When are you open on Friday?",
+   "keywords": [],
+   "wav": "wav/en/s03.wav",
+   "seconds": 1.695,
+   "sha256": "48e7c28c0680d38aa5711a081a8f438aa0772037568bd26cb27c065da0f9bcd0"
+  },
+  {
+   "set": "en",
+   "id": "s04",
+   "kind": "service",
+   "lang": "en",
+   "text": "I have had a bad toothache since yesterday, what should I do?",
+   "keywords": [],
+   "wav": "wav/en/s04.wav",
+   "seconds": 3.204,
+   "sha256": "2eecc31361e97a3461f56a78197fcab8e919b4b80cc35b913225e295f1194c02"
+  },
+  {
+   "set": "en",
+   "id": "s05",
+   "kind": "service",
+   "lang": "en",
+   "text": "Can I order my prescription by phone?",
+   "keywords": [],
+   "wav": "wav/en/s05.wav",
+   "seconds": 2.345,
+   "sha256": "4fa2da718fc5ef49a0c17dd07d8cf53a3675ade7e3156ee2cf8255262d90734c"
+  },
+  {
+   "set": "en",
+   "id": "s06",
+   "kind": "service",
+   "lang": "en",
+   "text": "I am new in town and I am looking for a practice for my family.",
+   "keywords": [],
+   "wav": "wav/en/s06.wav",
+   "seconds": 3.576,
+   "sha256": "d772cafe7ffabc7940cfedbc6fdb4d2dc14ff9c0283b22df0154035d537cc137"
+  },
+  {
+   "set": "en",
+   "id": "s07",
+   "kind": "service",
+   "lang": "en",
+   "text": "Can you tell me how to get to you?",
+   "keywords": [],
+   "wav": "wav/en/s07.wav",
+   "seconds": 1.707,
+   "sha256": "8e48c77ada9ed393096852303854f8d22562b5de78a75f0eb2375c10d9873821"
+  },
+  {
+   "set": "en",
+   "id": "s08",
+   "kind": "service",
+   "lang": "en",
+   "text": "My child has broken a tooth, is that an emergency?",
+   "keywords": [],
+   "wav": "wav/en/s08.wav",
+   "seconds": 3.135,
+   "sha256": "8e84544b8c3769bf799adb3f168a4cd5c3a013097ddce9c968e5feb4cbc41746"
+  },
+  {
+   "set": "en",
+   "id": "s09",
+   "kind": "service",
+   "lang": "en",
+   "text": "I would like to move my appointment from Monday to Thursday.",
+   "keywords": [],
+   "wav": "wav/en/s09.wav",
+   "seconds": 3.123,
+   "sha256": "77ade4a158eb3986b50e13bc3af3d9760edf07eaa9291514cd23ed018eaf3282"
+  },
+  {
+   "set": "en",
+   "id": "s10",
+   "kind": "service",
+   "lang": "en",
+   "text": "Do I need a referral for the first appointment?",
+   "keywords": [],
+   "wav": "wav/en/s10.wav",
+   "seconds": 2.531,
+   "sha256": "9fad84ba9ce1e4eed59bcb8c8123fb69f9c195142117b12ff994a5bb821a74a3"
+  },
+  {
+   "set": "de-phone",
+   "id": "f01",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Was ist die Hauptstadt von Deutschland?",
+   "keywords": [
+    "Berlin"
+   ],
+   "wav": "wav/de-phone/f01.wav",
+   "seconds": 1.939,
+   "sha256": "25c5a4de92a06dac2425839482bf788b24e90962aab7c7fa37431b6d31bba2d1"
+  },
+  {
+   "set": "de-phone",
+   "id": "f02",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wie viele Tage hat eine Woche?",
+   "keywords": [
+    "sieben",
+    "7"
+   ],
+   "wav": "wav/de-phone/f02.wav",
+   "seconds": 1.916,
+   "sha256": "e5f57b80c29fa3c5f2b15047951e3111d2aee12da18f2322af2a4738a10ff0c7"
+  },
+  {
+   "set": "de-phone",
+   "id": "f03",
+   "kind": "fact",
+   "lang": "de",
+   "text": "In welcher Stadt steht der Eiffelturm?",
+   "keywords": [
+    "Paris"
+   ],
+   "wav": "wav/de-phone/f03.wav",
+   "seconds": 2.067,
+   "sha256": "90a069beed6b11af6661a8e3c8749e23f46268e54ab35131b93204488798c3ef"
+  },
+  {
+   "set": "de-phone",
+   "id": "f04",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Was ist zwei plus zwei?",
+   "keywords": [
+    "vier",
+    "4"
+   ],
+   "wav": "wav/de-phone/f04.wav",
+   "seconds": 1.753,
+   "sha256": "5baa352f53f970c2b29cb0db0957b77b6a8d52ea3d959a184e867a28ba5cfd01"
+  },
+  {
+   "set": "de-phone",
+   "id": "f05",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welcher große Fluss fließt durch Köln?",
+   "keywords": [
+    "Rhein"
+   ],
+   "wav": "wav/de-phone/f05.wav",
+   "seconds": 2.136,
+   "sha256": "7eb2f2d8a4d18753f5a5f5497e92ffe1b078aa8c4365c7866ee21bf8b8a87d50"
+  },
+  {
+   "set": "de-phone",
+   "id": "f06",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welches Gas brauchen Menschen zum Atmen?",
+   "keywords": [
+    "Sauerstoff"
+   ],
+   "wav": "wav/de-phone/f06.wav",
+   "seconds": 2.473,
+   "sha256": "4cf8b94d6da95c7f80117d357f6ffb5b5ff474096ae30dc317a806ffaf43a907"
+  },
+  {
+   "set": "de-phone",
+   "id": "f07",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wie viele Monate hat ein Jahr?",
+   "keywords": [
+    "zwölf",
+    "12"
+   ],
+   "wav": "wav/de-phone/f07.wav",
+   "seconds": 1.916,
+   "sha256": "000dcb251e9acbcab37208e3e416b33eb41582edce08276ffc250386ec8f2c4e"
+  },
+  {
+   "set": "de-phone",
+   "id": "f08",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welcher ist der größte Planet in unserem Sonnensystem?",
+   "keywords": [
+    "Jupiter"
+   ],
+   "wav": "wav/de-phone/f08.wav",
+   "seconds": 2.949,
+   "sha256": "cebdfb5afac6da803728d38930ad837338e9a87563a3e99f26233f847de81018"
+  },
+  {
+   "set": "de-phone",
+   "id": "f09",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Was entsteht, wenn Eis schmilzt?",
+   "keywords": [
+    "Wasser"
+   ],
+   "wav": "wav/de-phone/f09.wav",
+   "seconds": 1.834,
+   "sha256": "cf734b7da64445a7200239a0aa836a2287482d01570eb696781ab473615dacf8"
+  },
+  {
+   "set": "de-phone",
+   "id": "f10",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wer hat den Faust geschrieben?",
+   "keywords": [
+    "Goethe"
+   ],
+   "wav": "wav/de-phone/f10.wav",
+   "seconds": 1.718,
+   "sha256": "68808410eecd0b7e18bebe5aa11d49846d5c777f17f36e6dd33b2127e32535b7"
+  },
+  {
+   "set": "de-phone",
+   "id": "f11",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welche Farbe hat der Himmel an einem klaren Tag?",
+   "keywords": [
+    "blau"
+   ],
+   "wav": "wav/de-phone/f11.wav",
+   "seconds": 2.403,
+   "sha256": "929531b7f74610b0be03f7074e98df4e6a091a63c7a57a72ad1fa0a417911438"
+  },
+  {
+   "set": "de-phone",
+   "id": "f12",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wie viele Minuten hat eine Stunde?",
+   "keywords": [
+    "sechzig",
+    "60"
+   ],
+   "wav": "wav/de-phone/f12.wav",
+   "seconds": 1.997,
+   "sha256": "c923f68bba10fb00565e581a52dd7ec00e2f2f9edbbc41916fbc6efd25ad3050"
+  },
+  {
+   "set": "de-phone",
+   "id": "f13",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Mit welcher Währung bezahlt man in Frankreich?",
+   "keywords": [
+    "Euro"
+   ],
+   "wav": "wav/de-phone/f13.wav",
+   "seconds": 2.519,
+   "sha256": "c6591e4797111e43aaa72625b3ed523e1b0ac78d126758f1d4499dfe46123459"
+  },
+  {
+   "set": "de-phone",
+   "id": "f14",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welcher ist der größte Ozean der Erde?",
+   "keywords": [
+    "Pazifik",
+    "Pazifisch"
+   ],
+   "wav": "wav/de-phone/f14.wav",
+   "seconds": 2.415,
+   "sha256": "027f5290b6686709c198cc76d502206efda0460299d3c69cc9e4927337ed1213"
+  },
+  {
+   "set": "de-phone",
+   "id": "f15",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Wie viele Beine hat eine Spinne?",
+   "keywords": [
+    "acht",
+    "8"
+   ],
+   "wav": "wav/de-phone/f15.wav",
+   "seconds": 1.962,
+   "sha256": "166a31a6d3b894837b32e18b7ae0526a67ac974c591083737f265fc2a7eaa2f6"
+  },
+  {
+   "set": "de-phone",
+   "id": "f16",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Bei wie viel Grad Celsius kocht Wasser?",
+   "keywords": [
+    "hundert",
+    "100"
+   ],
+   "wav": "wav/de-phone/f16.wav",
+   "seconds": 2.485,
+   "sha256": "3daf38373ed0e54666224ee55625ba3d6e79be862e9e3f0cec9fdc5e4b40226c"
+  },
+  {
+   "set": "de-phone",
+   "id": "f17",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Zu welchem Arzt geht man mit Zahnschmerzen?",
+   "keywords": [
+    "Zahnarzt",
+    "Zahnärztin"
+   ],
+   "wav": "wav/de-phone/f17.wav",
+   "seconds": 2.496,
+   "sha256": "7f699751500d479cb488d5e84084cdb9320469aa442c88508d7a4a584563fddd"
+  },
+  {
+   "set": "de-phone",
+   "id": "f18",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Welcher Tag kommt nach Dienstag?",
+   "keywords": [
+    "Mittwoch"
+   ],
+   "wav": "wav/de-phone/f18.wav",
+   "seconds": 1.776,
+   "sha256": "2edebc427d284e99f175b1fb7de950e4a180343d954fac1a76b06af05c15705e"
+  },
+  {
+   "set": "de-phone",
+   "id": "f19",
+   "kind": "fact",
+   "lang": "de",
+   "text": "Was ist drei mal drei?",
+   "keywords": [
+    "neun",
+    "9"
+   ],
+   "wav": "wav/de-phone/f19.wav",
+   "seconds": 1.463,
+   "sha256": "30e112e7aae4f34f11e2d11224a11abb0b6164033c7c8105f8e7c29c6d1f35d6"
+  },
+  {
+   "set": "de-phone",
+   "id": "f20",
+   "kind": "fact",
+   "lang": "de",
+   "text": "In welcher Jahreszeit ist Weihnachten in Deutschland?",
+   "keywords": [
+    "Winter"
+   ],
+   "wav": "wav/de-phone/f20.wav",
+   "seconds": 2.995,
+   "sha256": "a2b507397540b9d2f31fd8f9ed3f3f2cc5a6ad316ac9d2f7d0478bb873af45f9"
+  },
+  {
+   "set": "de-phone",
+   "id": "s01",
+   "kind": "service",
+   "lang": "de",
+   "text": "Guten Tag, ich möchte einen Termin für eine Zahnreinigung vereinbaren.",
+   "keywords": [],
+   "wav": "wav/de-phone/s01.wav",
+   "seconds": 3.541,
+   "sha256": "b7badba7ee4c2aad51892f25dabb357bb2d8eda8e91cf1d2f967024de8a66459"
+  },
+  {
+   "set": "de-phone",
+   "id": "s02",
+   "kind": "service",
+   "lang": "de",
+   "text": "Ich habe morgen um zehn einen Termin und muss ihn leider absagen.",
+   "keywords": [],
+   "wav": "wav/de-phone/s02.wav",
+   "seconds": 3.425,
+   "sha256": "5dee1de05a01847d43d724aae5e4eb0518c8eadb4fd49e181c7174ca8a0c5499"
+  },
+  {
+   "set": "de-phone",
+   "id": "s03",
+   "kind": "service",
+   "lang": "de",
+   "text": "Wann haben Sie am Freitag geöffnet?",
+   "keywords": [],
+   "wav": "wav/de-phone/s03.wav",
+   "seconds": 2.02,
+   "sha256": "9a1ab600c4e6c5b0ad0b970b48d5e40123478c35d9f117923683c5203a9b3be8"
+  },
+  {
+   "set": "de-phone",
+   "id": "s04",
+   "kind": "service",
+   "lang": "de",
+   "text": "Ich habe seit gestern starke Zahnschmerzen, was soll ich tun?",
+   "keywords": [],
+   "wav": "wav/de-phone/s04.wav",
+   "seconds": 3.193,
+   "sha256": "dadc85dc4a0ef8eba70ffc9983c99a89ea01849d0627fba96a242bbf1cea1d04"
+  },
+  {
+   "set": "de-phone",
+   "id": "s05",
+   "kind": "service",
+   "lang": "de",
+   "text": "Kann ich mein Rezept telefonisch bestellen?",
+   "keywords": [],
+   "wav": "wav/de-phone/s05.wav",
+   "seconds": 2.183,
+   "sha256": "f3412193e162afc31f6211c6865e4233760d2a6c0daec9f8e0f91641c0ce4a3d"
+  },
+  {
+   "set": "de-phone",
+   "id": "s06",
+   "kind": "service",
+   "lang": "de",
+   "text": "Ich bin neu in der Stadt und suche eine Praxis für meine Familie.",
+   "keywords": [],
+   "wav": "wav/de-phone/s06.wav",
+   "seconds": 3.553,
+   "sha256": "21305d8e5c7d1f7b965e55d0066d7c56f0001721b15165b675225fc9bf91360a"
+  },
+  {
+   "set": "de-phone",
+   "id": "s07",
+   "kind": "service",
+   "lang": "de",
+   "text": "Können Sie mir sagen, wie ich zu Ihnen komme?",
+   "keywords": [],
+   "wav": "wav/de-phone/s07.wav",
+   "seconds": 2.217,
+   "sha256": "eea81004f6e0445127786f5c5a04b136c4caa01b57e453b532ad679b84d655bd"
+  },
+  {
+   "set": "de-phone",
+   "id": "s08",
+   "kind": "service",
+   "lang": "de",
+   "text": "Mein Kind hat sich einen Zahn abgebrochen, ist das ein Notfall?",
+   "keywords": [],
+   "wav": "wav/de-phone/s08.wav",
+   "seconds": 3.135,
+   "sha256": "2d08e99b048369fd090b21ff7e035d15198c487f54a95fd1e39990166fd33443"
+  },
+  {
+   "set": "de-phone",
+   "id": "s09",
+   "kind": "service",
+   "lang": "de",
+   "text": "Ich möchte meinen Termin von Montag auf Donnerstag verschieben.",
+   "keywords": [],
+   "wav": "wav/de-phone/s09.wav",
+   "seconds": 3.111,
+   "sha256": "487ac84f1c205f78166352e807146363059214ef9b03db8fd17388f74fd60c27"
+  },
+  {
+   "set": "de-phone",
+   "id": "s10",
+   "kind": "service",
+   "lang": "de",
+   "text": "Brauche ich für den ersten Termin eine Überweisung?",
+   "keywords": [],
+   "wav": "wav/de-phone/s10.wav",
+   "seconds": 2.566,
+   "sha256": "f9486d11def342acb9b4dba91e8599c8d3ce68a7e95bded66a3059b1a1ae92a8"
+  }
+ ]
+}

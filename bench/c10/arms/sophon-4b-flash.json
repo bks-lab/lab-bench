@@ -1,0 +1,12 @@
+{
+ "weights": "adventists-ai/Sophon-Realtime-4B-Flash",
+ "code": "adventists-ai/sophon-realtime flash/",
+ "wire": "realtime",
+ "url": "ws://127.0.0.1:8000/v1/realtime",
+ "instructions": "You are a friendly receptionist and helpful voice assistant. Keep answers short. Always reply in the same language the caller speaks.",
+ "start": "cd $C10_HOME/sophon/flash && VLLM_USE_FLASHINFER_SAMPLER=0 MODEL_DIR=$C10_HOME/models/sophon-4b-flash GPU=0 PORT=8000 bash start.sh",
+ "stop": "cd $C10_HOME/sophon/flash && PORT=8000 bash stop.sh",
+ "health": "curl -sf -m2 http://127.0.0.1:8000/health",
+ "arm": "sophon-4b-flash",
+ "note": "VLLM_USE_FLASHINFER_SAMPLER=0: flashinfer JIT-compiles its sampling kernel and needs nvcc, which the VM has no toolkit for; vLLM falls back to its PyTorch sampler"
+}
