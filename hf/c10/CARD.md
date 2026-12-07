@@ -45,6 +45,16 @@ Built from commit `{{COMMIT}}`. The test plan, written before the first run, is
 Each model ran behind its own published server (vLLM-Omni Realtime API for Sophon, `haru.server`, the moshi
 server and NVIDIA's fork of it), client and server on the same machine, so the numbers carry no network delay.
 
+## Results in short
+
+Full summary: [results/c10/findings.md](https://github.com/bks-lab/lab-bench/blob/main/results/c10/findings.md).
+
+- Only Sophon-Realtime-4B-Flash holds a German conversation: 12 of 20 German facts, 16 of 20 English, 8
+  sessions at once without underrun. Its German answers come after about 2 s, because its end-of-turn check
+  has prompt tables for English and Chinese only.
+- PersonaPlex-7B and Moshi-7B answer in English only (0 of 20 German facts) and serve one conversation at a time.
+- Haru-4B gave no usable conversation: it greets for about 17 s and then barely takes up the question.
+
 ## Configs
 
 **samples.** A fixed subset of the single-session dialogs, the same prompts for every model: the prompt (a
@@ -60,7 +70,8 @@ ones again in telephone band).
 ladder (1, 2, 4, 8, 16 conversations at once). Time to first audio as median and p95 with 95 % bootstrap
 intervals, underrun share, factual answers with a reference keyword, answers in the prompt's language, GPU
 energy per conversation minute, and the capacity (largest level with p95 at or below 1.5 s, at most 1 %
-underrun, no failed session).
+underrun, no failed session, and p95 time until the server accepts the session at most 1.5 s above its
+single-session median).
 
 ## Limitations
 
