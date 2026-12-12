@@ -217,3 +217,30 @@ ssh tunnel instead of the LAN, so p50 and per-hour values carry that path. Think
   is read from nvidia-smi only. It fits the card. Load 14.6 s (three loads 14.6, 15.1, 13.9 s), the slowest of the
   series.
 - The run is one run, like every arm above.
+
+## Addendum 2026-12-12: Qwen4-35B-A3B
+
+One arm added after the series (plan/t12.md, Addendum 2026-12-12); the tables above are unchanged. Same path as
+Inkling: GPU VM `hssgpu01` (vfio), Ollama **v0.40.22** in Docker, vLLM stopped, called through an ssh tunnel (here
+from the Mac mini, not the laptop). Thinking off by effort off and an empty think part, the documented
+non-thinking form.
+
+| class | model | quant | scen de | scen en | int2 de | int2 en | fd26 en | slot F1 de | slot F1 en | frame de | frame en | p50 ms route1 | decisions per h | p50 ms ex1 | utterances per h | VRAM GiB | load s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| moe | qwen4-35b-a3b | Q4_K_M | 71.2 | 72.9 | 83.8 | 85.3 | 60.0 | 41.8 | 46.7 | 32.4 | 34.7 | 160 | 21,420 | 209 | 14,879 | 22.7 | 23.1 |
+
+- **Routing:** 1.2 points below Qwen3.8-27B on MASSIVE scenario de (71.2 against 72.4), level with Gemma 4 12B
+  (72.2), 2.0 above Inkling 2 Mini. Weaker on the intent questions (int2 de 83.8, Qwen3.8 90.5) and on
+  fast-decisions (60.0, series range 54.9 to 62.9). Letter mass 0.999, no prefix needed. The template check found
+  one token difference between Ollama's chat path and the raw prompt (149 against 150).
+- **Extraction:** slot F1 de 41.8, mid-field (Qwen3.8-27B 54.3, Inkling 44.9); 4 of 4000 utterances with a parse or
+  call error (1 de, 3 en).
+- **Speed:** 21,420 decisions per hour, 1.3 times Qwen3.8-27B, slower than Inkling (30,006) despite fewer active
+  parameters; ex1 is faster than both (14,879 utterances per hour).
+- **Memory:** the default build is a 36.98 GB file, but `/api/ps` reports 20.7 GiB loaded, all of it on the GPU, and
+  nvidia-smi peaks at 22.7 GiB above idle. Ollama keeps the 20B n-gram table out of VRAM, so the model fits the card
+  without a split; the note in plan/t12.md written before the run expected a split and is corrected there.
+  Load 23.1 s (20.9, 23.1, 23.9 s), the slowest of the series.
+- In the private k2a candidate run of the same night (llama.cpp, Unsloth UD-IQ4_XS) the model was the strongest
+  all-rounder on the 4090; in this routing and extraction series it is good but not ahead.
+- The run is one run, like every arm above.

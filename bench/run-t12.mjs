@@ -55,7 +55,7 @@ export const SERIES = [
   // added 2026-11-28 (plan/t12.md, addendum): Thinking Machines, Apache 2.0, 26.1B looped MoE, Ollama IQ4_NL 19 GB
   { arm: 'inkling-2-mini', model: 'inkling-2-mini:26b-a5b', template: 'inkling2', cls: 'moe' },
   // added 2026-12-12 (plan/t12.md, addendum): Qwen, Apache 2.0, 35B MoE (3B active) plus a 20B n-gram table,
-  // Ollama default tag 36-37 GB, larger than the 24 GB card, so part of it runs from system memory
+  // Ollama default tag, a 37 GB file; Ollama keeps the n-gram table out of VRAM, 20.7 GiB on the GPU (run 2026-12-12)
   { arm: 'qwen4-35b-a3b', model: 'qwen4:35b-a3b', template: 'qwen4', cls: 'moe' },
 ];
 // The arm measured before T12 (results/route1/method.md), listed for the series table only.

@@ -509,6 +509,48 @@
    "measured_by_t12_driver": true
   },
   {
+   "arm": "qwen4-35b-a3b",
+   "model": "qwen4:35b-a3b",
+   "family": "Qwen4 (MoE)",
+   "size_class": "moe",
+   "params_b": 56.4,
+   "quant": "Q4_K_M",
+   "digest": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+   "route1": {
+    "accuracy": 75.9,
+    "n": 14396,
+    "excluded_unanswered_by_design": 100,
+    "accuracy_groups": {
+     "massive scenario, de": 71.2,
+     "massive scenario, en": 72.9,
+     "massive intent, 2+ options, de": 83.8,
+     "massive intent, 2+ options, en": 85.3,
+     "fastdec, tasks with 26 options or fewer, en": 60
+    },
+    "letter_mass_below_05_share": 0.0106,
+    "letter_mass_median": 0.999,
+    "format_failure": false,
+    "wall_s": 2437,
+    "items_per_s": 5.91,
+    "p50_ms": 160
+   },
+   "ex1": {
+    "slot_f1_de": 41.8,
+    "slot_f1_en": 46.7,
+    "exact_frame_de": 32.4,
+    "exact_frame_en": 34.7,
+    "n": 2000,
+    "wall_s": 518,
+    "items_per_s": 3.86,
+    "p50_ms": 209
+   },
+   "vram_max_mib": 23300,
+   "vram_idle_mib": 97,
+   "fits_in_vram": true,
+   "load_s": 23.1,
+   "measured_by_t12_driver": true
+  },
+  {
    "arm": "winnow-12b",
    "model": "hf.co/EldanRing/Winnow-12B:Q8_0",
    "family": "Gemma 4 (LoRA)",
