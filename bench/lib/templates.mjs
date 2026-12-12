@@ -13,8 +13,10 @@
  *   granite  Granite 4 (no thinking mode)
  *   inkling2 Inkling 2 Mini: Ollama names the built-in renderer inkling2 (no template text); effort 0
  *            plus an empty thinking part, because effort 0 alone does not switch reasoning off fully
+ *   qwen4    Qwen4: a leading system turn with the effort (off), the caller's system text as its own
+ *            system turn, and an empty think part <think></think> (the documented non-thinking form)
  */
-export const TEMPLATES = ['chatml', 'gemma4', 'gemma', 'phi4', 'mistral', 'granite', 'inkling2'];
+export const TEMPLATES = ['chatml', 'gemma4', 'gemma', 'phi4', 'mistral', 'granite', 'inkling2', 'qwen4'];
 
 export function rawPrompt(template, system, user, prefix = '') {
   switch (template) {
@@ -28,6 +30,8 @@ export function rawPrompt(template, system, user, prefix = '') {
       + '<|message_system|><|content_text|>Thinking effort level: 0<|end_message|>'
       + `<|message_user|><|content_text|>${user}<|end_message|>`
       + `<|message_model|><|content_thinking|><|end_message|><|message_model|><|content_text|>${prefix}`;
+    case 'qwen4': return '<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n'
+      + `<|im_start|>system\n${system}<|im_end|>\n<|im_start|>user\n${user}<|im_end|>\n<|im_start|>assistant\n<think></think>${prefix}`;
     default: throw new Error(`unknown template ${template}`);
   }
 }

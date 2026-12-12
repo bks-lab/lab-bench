@@ -8,7 +8,7 @@ and the seeded option shuffle of bench/normalize.mjs (mulberry32).
 """
 LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 SYSTEM_ROUTE = "You classify a short text. Answer each multiple-choice question with the letter of exactly one option."
-TEMPLATES = ("chatml", "gemma4", "gemma", "phi4", "mistral", "granite", "inkling2")
+TEMPLATES = ("chatml", "gemma4", "gemma", "phi4", "mistral", "granite", "inkling2", "qwen4")
 M32 = 0xFFFFFFFF
 
 
@@ -31,6 +31,9 @@ def raw_prompt(template, system, user, prefix=""):
                 "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|>"
                 f"<|message_user|><|content_text|>{user}<|end_message|>"
                 f"<|message_model|><|content_thinking|><|end_message|><|message_model|><|content_text|>{prefix}")
+    if template == "qwen4":  # Qwen4 chat template, effort off: own effort turn, empty think part (plan/t12.md, addendum)
+        return ("<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n"
+                f"<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n<think></think>{prefix}")
     raise ValueError(f"unknown template {template}")
 
 
