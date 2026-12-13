@@ -23,3 +23,17 @@ test('the existing templates stay as measured in October', () => {
   assert.ok(rawPrompt('gemma4', 's', 'u').endsWith('<|turn>model\n<|channel>thought\n<channel|>'));
   assert.throws(() => rawPrompt('bogus', 's', 'u'));
 });
+
+test('qwen4 follows the Qwen4 chat template with reasoning effort off', () => {
+  // Qwen/Qwen4-35B-A3B tokenizer-compat/chat_template.jinja: a leading system turn names the effort, the
+  // caller's system text follows as its own system turn, and with effort off the generation prompt closes
+  // the think part at once (<think></think>, no newlines; in Qwen4 the think tags are plain text).
+  assert.ok(TEMPLATES.includes('qwen4'));
+  assert.equal(
+    rawPrompt('qwen4', 'SYS', 'USER', 'Answer: **'),
+    '<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n'
+      + '<|im_start|>system\nSYS<|im_end|>\n'
+      + '<|im_start|>user\nUSER<|im_end|>\n'
+      + '<|im_start|>assistant\n<think></think>Answer: **',
+  );
+});

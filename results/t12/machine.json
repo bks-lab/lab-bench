@@ -727,6 +727,64 @@
    ],
    "load_wall_ms_median": 14602,
    "load_note": "three loads after an unload, empty prompt, num_ctx 16384, wall time of the HTTP call from the Mac; the file is in the OS cache after the run, so this is a warm-disk load"
+  },
+  "qwen4-35b-a3b": {
+   "arm": "qwen4-35b-a3b",
+   "model": "qwen4:35b-a3b",
+   "class": "moe",
+   "template": "qwen4",
+   "digest": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+   "quantization": "Q4_K_M",
+   "parameter_size": "56.4B",
+   "file_bytes": 36981025364,
+   "runtime": "ollama 0.40.22",
+   "host": "hssgpu01-rtx4090-vfio:11434",
+   "started": "2026-12-12T22:13:42.750Z",
+   "idle_vram_mib": 97,
+   "template_check": {
+    "question": "massive-0-de scenario",
+    "chat_prompt_tokens": 149,
+    "raw_prompt_tokens": 150,
+    "diff": 1,
+    "chat_first": "",
+    "raw_first": "A"
+   },
+   "load_ms": null,
+   "ps_size_bytes": 22179217406,
+   "ps_size_vram_bytes": 22179217406,
+   "ps_context_length": 16384,
+   "loaded_vram_mib": 23166,
+   "probe": [
+    {
+     "prefix": "",
+     "median_mass": 0.9964,
+     "file": "results/route1/qwen4-35b-a3b/2026-12-12-run1-probe.jsonl"
+    }
+   ],
+   "prefix": "",
+   "route1_format_failure": false,
+   "route1": {
+    "wall_s": 2437,
+    "vram_max_mib": 23300,
+    "vram_samples": 121,
+    "ps_size_bytes": 22245162351,
+    "ps_size_vram_bytes": 22245162351
+   },
+   "ex1": {
+    "wall_s": 518,
+    "vram_max_mib": 22958,
+    "vram_samples": 25,
+    "ps_size_bytes": 22235295250,
+    "ps_size_vram_bytes": 22235295250
+   },
+   "finished": "2026-12-12T23:05:24.817Z",
+   "load_wall_ms": [
+    23874,
+    23131,
+    20850
+   ],
+   "load_wall_ms_median": 23131,
+   "load_note": "three loads after an unload, empty prompt, num_ctx 16384, wall time of the HTTP call from the Mac; the file is in the OS cache after the run, so this is a warm-disk load"
   }
  }
 }

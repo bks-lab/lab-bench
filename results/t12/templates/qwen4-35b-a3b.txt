@@ -1,0 +1,3 @@
+# Ollama template of qwen4:35b-a3b (digest 2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd), /api/show, read 2026-12-12T22:13:42.801Z
+# runner template: qwen4
+{{ .Prompt }}
